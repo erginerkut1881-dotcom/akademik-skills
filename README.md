@@ -1,14 +1,16 @@
 # Akademik Skills
 
-[Araştırma v3.0 ve SPSS v2.0 paketini indir](https://github.com/erginerkut1881-dotcom/akademik-skills/raw/refs/heads/main/akademik-skills.zip)
+[Araştırma v3.2 ve SPSS v2.0 paketini indir](https://github.com/erginerkut1881-dotcom/akademik-skills/raw/refs/heads/main/akademik-skills.zip)
 
 [Token Tasarrufu v1.0 paketini indir](https://github.com/erginerkut1881-dotcom/akademik-skills/raw/refs/heads/main/token-tasarruf-skill.zip)
+
+Yalnız araştırma için ZIP içindeki `arastirma-skill` klasörünü alt klasörleriyle birlikte kurun. Eleştirel Düşünme eklentisi isteğe bağlıdır.
 
 ## İçerik
 
 - **Token Tasarrufu** — Tekrarlanan okumaları ve gereksiz araç çıktılarını azaltır. Araştırma ve SPSS doğrulamalarını korur. Tek başına da kullanılabilir.
 
-- **Araştırma** — Literatür taraması, yayın envanteri, kanıt tabloları, yanlılık değerlendirmesi ve Zotero için RIS çıktısı.
+- **Araştırma** — Literatür taraması, yayın envanteri, kanıt tabloları, yanlılık değerlendirmesi ve yayın kimliği kontrolü, eleme sayımları ve Zotero için RIS çıktısı.
 - **SPSS** — Yöntem seçimi, eksik veri ve ölçek kontrolleri, veri ve syntax sürüm takibi, APA 7 raporlama.
 
 ## Kurulum
