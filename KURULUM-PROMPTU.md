@@ -7,7 +7,7 @@ Araştırma becerisini kullandığım yapay zekâ ortamına entegre et.
 
 Kaynak: https://github.com/erginerkut1881-dotcom/akademik-skills
 Paket: arastirma-skill.zip (eski akademik-skills.zip dosyasını kullanma)
-Hedef: yalnızca arastirma-skill/ klasörü (v4.2.0 veya daha yeni bir uyumlu sürüm).
+Hedef: yalnızca arastirma-skill/ klasörü (v4.2.2 veya daha yeni bir uyumlu sürüm).
 
 1. Ortamın dosya, internet ve kalıcı beceri desteğini kontrol et. Ekteki paketi veya deponun main dalındaki arastirma-skill.zip dosyasını kullan. Erişemiyorsan ZIP'i benden iste.
 2. Arşivin yollarını, bağlantılarını ve içeriğini güvenlik açısından incele. SKILL.md, VERSION, başvurulan dosyalar ve betikleri kontrol et. Kurulum sırasında betik çalıştırma, veri gönderme veya başka beceri kurma.
