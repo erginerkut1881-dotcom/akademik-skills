@@ -1,5 +1,7 @@
 # Akademik Skills
 
+[Araştırma v4.2.0 bağımsız paketini indir](https://github.com/erginerkut1881-dotcom/akademik-skills/raw/refs/heads/main/arastirma-skill.zip) · [Kurulum promptu](KURULUM-PROMPTU.md)
+
 [Araştırma v3.2 ve SPSS v2.0 paketini indir](https://github.com/erginerkut1881-dotcom/akademik-skills/raw/refs/heads/main/akademik-skills.zip)
 
 [Token Tasarrufu v1.0 paketini indir](https://github.com/erginerkut1881-dotcom/akademik-skills/raw/refs/heads/main/token-tasarruf-skill.zip)
